@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Alpha Supplies",
+    "email": "alpha@example.com",
+    "phone": "111-222",
+    "category": "Local"
+  },
+  {
+    "name": "Beta Logistics",
+    "email": "beta@example.com",
+    "phone": "333-444",
+    "category": "International"
+  },
+  {
+    "name": "Gamma Imports",
+    "email": "gamma@example.com",
+    "phone": "555-666",
+    "category": "Interstate"
+  }
+]
